@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/affise/affise-mmp-sdk-ios.git",
       "state" : {
-        "revision" : "1a003ea91581109e64e7b3c7c6bc2827e11e2f85",
-        "version" : "1.7.18"
+        "revision" : "68193c03a0eec7ba00b713035f9b5e72f050f8d3",
+        "version" : "1.7.19"
       }
     },
     {

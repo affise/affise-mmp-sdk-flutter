@@ -1,3 +1,6 @@
+source 'https://github.com/affise/affise-podspecs'
+source 'https://cdn.cocoapods.org/'
+
 # Uncomment this line to define a global platform for your project
 # platform :ios, '13.0'
 
@@ -35,7 +38,7 @@ target 'Runner' do
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
 
   # # Manual dependencies. Use Flutter dependencies
-  # affise_version = '1.7.18'
+  # affise_version = '1.7.19'
   # # Affise modules
   # pod 'AffiseModule/AppsFlyer', affise_version
   # pod 'AffiseModule/Status', affise_version

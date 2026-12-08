@@ -1,0 +1,48 @@
+name: 'Pub publication status'
+description: 'Report per-package publication outcomes'
+
+inputs:
+  packages:
+    description: 'Expected packages and their step outcomes, one package=outcome per line'
+    required: true
+
+outputs:
+  icon:
+    description: 'Release status icon'
+    value: ${{ steps.format.outputs.icon }}
+  report:
+    description: 'Multiline list of package statuses'
+    value: ${{ steps.format.outputs.report }}
+
+runs:
+  using: composite
+  steps:
+    - name: Format publication outcomes
+      id: format
+      shell: bash
+      env:
+        PACKAGE_OUTCOMES: ${{ inputs.packages }}
+      run: |
+        icon='🟢'
+        report=()
+        while IFS='=' read -r package outcome; do
+          [[ -n "$package" ]] || continue
+          if [[ "$outcome" == success ]]; then
+            report+=("✅ $package")
+          else
+            report+=("❌ $package")
+            icon='🟡'
+          fi
+        done <<< "$PACKAGE_OUTCOMES"
+
+        if (( ${#report[@]} == 0 )); then
+          echo '::error::No package outcomes provided'
+          exit 1
+        fi
+
+        {
+          printf 'icon=%s\n' "$icon"
+          echo 'report<<PUB_STATUS'
+          printf '%s\n' "${report[@]}"
+          echo 'PUB_STATUS'
+        } >> "$GITHUB_OUTPUT"

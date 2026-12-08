@@ -43,7 +43,7 @@ flutter {
 
 dependencies {
     // // Manual dependencies. Use Flutter dependencies
-    // val affise_version = "1.7.18"
+    // val affise_version = "1.7.19"
 
     // // Affise modules
     // implementation("com.affise:module-androidid:$affise_version")

@@ -15,7 +15,8 @@ enum AffiseModules {
   SUBSCRIPTION,
   RUSTORE,
   HUAWEI,
-  TIKTOK;
+  TIKTOK,
+  HARDWARE;
 
   static AffiseModules? fromString(String? value) {
     if (value == null) return null;
@@ -56,6 +57,8 @@ extension AffiseModulesExt on AffiseModules {
         return "Huawei";
       case AffiseModules.TIKTOK:
         return "TikTok";
+      case AffiseModules.HARDWARE:
+        return "Hardware";
     }
   }
 }

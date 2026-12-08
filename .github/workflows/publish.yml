@@ -55,6 +55,10 @@ jobs:
         working-directory: affise_attribution_module_google
         run: flutter pub get
 
+      - name: Install Affise Attribution Hardware Module dependencies
+        working-directory: affise_attribution_module_hardware
+        run: flutter pub get
+
       - name: Install Affise Attribution Huawei Module dependencies
         working-directory: affise_attribution_module_huawei
         run: flutter pub get
@@ -120,6 +124,10 @@ jobs:
         working-directory: affise_attribution_module_google
         run: flutter pub publish --dry-run
 
+      - name: Publish Affise Attribution Hardware Module - dry run
+        working-directory: affise_attribution_module_hardware
+        run: flutter pub publish --dry-run
+
       - name: Publish Affise Attribution Huawei Module - dry run
         working-directory: affise_attribution_module_huawei
         run: flutter pub publish --dry-run
@@ -161,89 +169,138 @@ jobs:
         run: flutter pub publish --dry-run
 
       # Publish
+      # Try every package after preflight and report the original step outcomes.
       - name: Publish Affise Attribution Lib to pub.dev
+        id: publish_lib
+        continue-on-error: true
         working-directory: affise_attribution_lib
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution AdService Module to pub.dev
+        id: publish_adservice
+        continue-on-error: true
         working-directory: affise_attribution_module_adservice
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Advertising Module to pub.dev
+        id: publish_advertising
+        continue-on-error: true
         working-directory: affise_attribution_module_advertising
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution AndroidId Module to pub.dev
+        id: publish_androidid
+        continue-on-error: true
         working-directory: affise_attribution_module_androidid
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution AppsFlyer Module to pub.dev
+        id: publish_appsflyer
+        continue-on-error: true
         working-directory: affise_attribution_module_appsflyer
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Google Module to pub.dev
+        id: publish_google
+        continue-on-error: true
         working-directory: affise_attribution_module_google
         run: flutter pub publish --force
 
+      - name: Publish Affise Attribution Hardware Module to pub.dev
+        id: publish_hardware
+        continue-on-error: true
+        working-directory: affise_attribution_module_hardware
+        run: flutter pub publish --force
+
       - name: Publish Affise Attribution Huawei Module to pub.dev
+        id: publish_huawei
+        continue-on-error: true
         working-directory: affise_attribution_module_huawei
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Link Module to pub.dev
+        id: publish_link
+        continue-on-error: true
         working-directory: affise_attribution_module_link
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Meta Module to pub.dev
+        id: publish_meta
+        continue-on-error: true
         working-directory: affise_attribution_module_meta
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Network Module to pub.dev
+        id: publish_network
+        continue-on-error: true
         working-directory: affise_attribution_module_network
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Persistent Module to pub.dev
+        id: publish_persistent
+        continue-on-error: true
         working-directory: affise_attribution_module_persistent
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Phone Module to pub.dev
+        id: publish_phone
+        continue-on-error: true
         working-directory: affise_attribution_module_phone
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution RuStore Module to pub.dev
+        id: publish_rustore
+        continue-on-error: true
         working-directory: affise_attribution_module_rustore
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Status Module to pub.dev
+        id: publish_status
+        continue-on-error: true
         working-directory: affise_attribution_module_status
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution Subscription Module to pub.dev
+        id: publish_subscription
+        continue-on-error: true
         working-directory: affise_attribution_module_subscription
         run: flutter pub publish --force
 
       - name: Publish Affise Attribution TikTok Module to pub.dev
+        id: publish_tiktok
+        continue-on-error: true
         working-directory: affise_attribution_module_tiktok
         run: flutter pub publish --force
 
-      - name: Tg Release failed
+      - name: Prepare publication report
         continue-on-error: true
-        id: tg_failed
-        if: ${{ failure() }}
-        uses: appleboy/telegram-action@master
+        id: publish_report
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/pub-status
         with:
-          to: ${{ secrets.TELEGRAM_TO }}
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          format: markdown
-          disable_web_page_preview: true
-          message: |
-            🔴 Flutter `${{ steps.version_tag.outputs.VERSION }}` release failed
-
-            [Github Action](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})
+          # Keep entries for disabled publish steps: an empty outcome is not a success.
+          packages: |-
+            attribution-lib=${{ steps.publish_lib.outcome }}
+            module-adservice=${{ steps.publish_adservice.outcome }}
+            module-advertising=${{ steps.publish_advertising.outcome }}
+            module-androidid=${{ steps.publish_androidid.outcome }}
+            module-appsflyer=${{ steps.publish_appsflyer.outcome }}
+            module-google=${{ steps.publish_google.outcome }}
+            module-hardware=${{ steps.publish_hardware.outcome }}
+            module-huawei=${{ steps.publish_huawei.outcome }}
+            module-link=${{ steps.publish_link.outcome }}
+            module-meta=${{ steps.publish_meta.outcome }}
+            module-network=${{ steps.publish_network.outcome }}
+            module-persistent=${{ steps.publish_persistent.outcome }}
+            module-phone=${{ steps.publish_phone.outcome }}
+            module-rustore=${{ steps.publish_rustore.outcome }}
+            module-status=${{ steps.publish_status.outcome }}
+            module-subscription=${{ steps.publish_subscription.outcome }}
+            module-tiktok=${{ steps.publish_tiktok.outcome }}
 
       - name: Tg Release
         continue-on-error: true
-        id: tg_success
-        if: ${{ success() }}
+        if: ${{ !cancelled() && steps.publish_report.outcome == 'success' }}
         uses: appleboy/telegram-action@master
         with:
           to: ${{ secrets.TELEGRAM_TO }}
@@ -251,7 +308,9 @@ jobs:
           format: markdown
           disable_web_page_preview: true
           message: |
-            🟢 Flutter `${{ steps.version_tag.outputs.VERSION }}` release
+            ${{ steps.publish_report.outputs.icon }} Flutter `${{ steps.version_tag.outputs.VERSION || github.ref_name }}` release
+
+            ${{ steps.publish_report.outputs.report }}
 
             [Changelog](https://github.com/${{ github.repository }}/blob/${{ github.ref_name }}/CHANGELOG.md)
 

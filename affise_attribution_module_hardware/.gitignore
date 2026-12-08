@@ -1,0 +1,7 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.gradle/
+.build/
+.swiftpm/
+**/build/
+/pubspec.lock

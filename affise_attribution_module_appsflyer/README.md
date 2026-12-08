@@ -19,26 +19,14 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.18
-  affise_attribution_module_appsflyer: ^1.7.18
+  affise_attribution_lib: ^1.7.19
+  affise_attribution_module_appsflyer: ^1.7.19
 ```
 
 ## Native Dependencies
 
-Android:
-
-```kotlin
-com.affise:module-appsflyer:1.7.18
-```
-
-iOS:
-
-```ruby
-AffiseModule/AppsFlyer 1.7.18
-```
-
-Swift Package Manager:
-
-```swift
-AffiseModuleAppsFlyer 1.7.18
-```
+| Platform | Dependency | Version |
+| --- | --- | --- |
+| Android | `com.affise:module-appsflyer` | `1.7.19` |
+| iOS (CocoaPods) | `AffiseModule/AppsFlyer` | `1.7.19` |
+| iOS (SwiftPM) | `AffiseModuleAppsFlyer` | `1.7.19` |

@@ -16,6 +16,7 @@
 | `affise_attribution_module_androidid`        | [![latest release](https://badges.ws/pub/v/affise_attribution_module_androidid)](https://pub.dev/packages/affise_attribution_module_androidid)         |
 | `affise_attribution_module_appsflyer`        | [![latest release](https://badges.ws/pub/v/affise_attribution_module_appsflyer)](https://pub.dev/packages/affise_attribution_module_appsflyer)         |
 | `affise_attribution_module_google`           | [![latest release](https://badges.ws/pub/v/affise_attribution_module_google)](https://pub.dev/packages/affise_attribution_module_google)            |
+| `affise_attribution_module_hardware`         | [![latest release](https://badges.ws/pub/v/affise_attribution_module_hardware)](https://pub.dev/packages/affise_attribution_module_hardware)          |
 | `affise_attribution_module_huawei`           | [![latest release](https://badges.ws/pub/v/affise_attribution_module_huawei)](https://pub.dev/packages/affise_attribution_module_huawei)            |
 | `affise_attribution_module_link`             | [![latest release](https://badges.ws/pub/v/affise_attribution_module_link)](https://pub.dev/packages/affise_attribution_module_link)              |
 | `affise_attribution_module_meta`             | [![latest release](https://badges.ws/pub/v/affise_attribution_module_meta)](https://pub.dev/packages/affise_attribution_module_meta)              |
@@ -157,7 +158,7 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.18
+  affise_attribution_lib: ^1.7.19
 ```
 
 ### Integrate as git dependency
@@ -300,6 +301,7 @@ Example [`info.plist`](example/ios/Runner/Info.plist):
 | `affise_attribution_module_androidid`        | [![latest release](https://badges.ws/pub/v/affise_attribution_module_androidid)](https://pub.dev/packages/affise_attribution_module_androidid) | ✅ | ❌ |
 | `affise_attribution_module_appsflyer`        | [![latest release](https://badges.ws/pub/v/affise_attribution_module_appsflyer)](https://pub.dev/packages/affise_attribution_module_appsflyer) | ✅ | ✅ |
 | `affise_attribution_module_google`           | [![latest release](https://badges.ws/pub/v/affise_attribution_module_google)](https://pub.dev/packages/affise_attribution_module_google) | ❌ | ✅ |
+| `affise_attribution_module_hardware`         | [![latest release](https://badges.ws/pub/v/affise_attribution_module_hardware)](https://pub.dev/packages/affise_attribution_module_hardware) | ✅ | ✅ |
 | `affise_attribution_module_huawei`           | [![latest release](https://badges.ws/pub/v/affise_attribution_module_huawei)](https://pub.dev/packages/affise_attribution_module_huawei) | ✅ | ❌ |
 | `affise_attribution_module_link`             | [![latest release](https://badges.ws/pub/v/affise_attribution_module_link)](https://pub.dev/packages/affise_attribution_module_link) | ✅ | ✅ |
 | `affise_attribution_module_meta`             | [![latest release](https://badges.ws/pub/v/affise_attribution_module_meta)](https://pub.dev/packages/affise_attribution_module_meta) | ✅ | ❌ |
@@ -322,6 +324,7 @@ flutter pub add affise_attribution_module_advertising
 flutter pub add affise_attribution_module_androidid
 flutter pub add affise_attribution_module_appsflyer
 flutter pub add affise_attribution_module_google
+flutter pub add affise_attribution_module_hardware
 flutter pub add affise_attribution_module_huawei
 flutter pub add affise_attribution_module_link
 flutter pub add affise_attribution_module_meta
@@ -338,22 +341,23 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.18
-  affise_attribution_module_adservice: ^1.7.18
-  affise_attribution_module_advertising: ^1.7.18
-  affise_attribution_module_androidid: ^1.7.18
-  affise_attribution_module_appsflyer: ^1.7.18
-  affise_attribution_module_google: ^1.7.18
-  affise_attribution_module_huawei: ^1.7.18
-  affise_attribution_module_link: ^1.7.18
-  affise_attribution_module_meta: ^1.7.18
-  affise_attribution_module_network: ^1.7.18
-  affise_attribution_module_persistent: ^1.7.18
-  affise_attribution_module_phone: ^1.7.18
-  affise_attribution_module_rustore: ^1.7.18
-  affise_attribution_module_status: ^1.7.18
-  affise_attribution_module_subscription: ^1.7.18
-  affise_attribution_module_tiktok: ^1.7.18
+  affise_attribution_lib: ^1.7.19
+  affise_attribution_module_adservice: ^1.7.19
+  affise_attribution_module_advertising: ^1.7.19
+  affise_attribution_module_androidid: ^1.7.19
+  affise_attribution_module_appsflyer: ^1.7.19
+  affise_attribution_module_google: ^1.7.19
+  affise_attribution_module_hardware: ^1.7.19
+  affise_attribution_module_huawei: ^1.7.19
+  affise_attribution_module_link: ^1.7.19
+  affise_attribution_module_meta: ^1.7.19
+  affise_attribution_module_network: ^1.7.19
+  affise_attribution_module_persistent: ^1.7.19
+  affise_attribution_module_phone: ^1.7.19
+  affise_attribution_module_rustore: ^1.7.19
+  affise_attribution_module_status: ^1.7.19
+  affise_attribution_module_subscription: ^1.7.19
+  affise_attribution_module_tiktok: ^1.7.19
 ```
 
 #### Native
@@ -383,7 +387,7 @@ Add modules to android project
 Example [`example/android/app/build.gradle`](example/android/app/build.gradle)
 
 ```gradle
-final affise_version = '1.7.18'
+final affise_version = '1.7.19'
 
 dependencies {
     // Affise modules
@@ -423,10 +427,13 @@ Add modules to iOS project
 Example [example/ios/Podfile](example/ios/Podfile)
 
 ```ruby
+source 'https://github.com/affise/affise-podspecs'
+source 'https://cdn.cocoapods.org/'
+
 target 'Runner' do
   # ...
   
-  affise_version = '1.7.18'
+  affise_version = '1.7.19'
   # All Affise Modules
   pod 'AffiseModule', affise_version
   # Or only specific Modules
