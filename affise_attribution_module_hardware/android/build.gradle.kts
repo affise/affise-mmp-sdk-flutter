@@ -28,6 +28,7 @@ plugins {
 
 android {
     namespace = "com.affise.affise_attribution_module_hardware"
+
     compileSdk = 36
 
     compileOptions {
@@ -37,6 +38,12 @@ android {
 
     kotlinOptions {
         jvmTarget = JavaVersion.VERSION_17.toString()
+    }
+
+    sourceSets {
+        getByName("main") {
+            java.srcDirs("src/main/kotlin")
+        }
     }
 
     defaultConfig {

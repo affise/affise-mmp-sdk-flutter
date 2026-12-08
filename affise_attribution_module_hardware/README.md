@@ -1,18 +1,27 @@
 # Affise Attribution Module Hardware
 
-Flutter wrapper for the native Affise Hardware module on Android and iOS. This package does not expose a separate Dart API.
+Flutter wrapper package for the Affise Hardware native module.
+
+This package does not expose a Dart API. Add it to a Flutter application to include the native Hardware module dependency for Android and iOS.
 
 ## Integration
 
-Add the Hardware package alongside the main Affise Flutter SDK:
+### Integrate as dependency
+
+Run console command
+
+```console
+flutter pub add affise_attribution_lib
+flutter pub add affise_attribution_module_hardware
+```
+
+or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
   affise_attribution_lib: ^1.7.19
   affise_attribution_module_hardware: ^1.7.19
 ```
-
-For a local checkout, use a path dependency as shown in the [main SDK example](../affise_attribution_lib/example/pubspec.yaml).
 
 ## Native Dependencies
 
@@ -21,5 +30,3 @@ For a local checkout, use a path dependency as shown in the [main SDK example](.
 | Android | `com.affise:module-hardware` | `1.7.19` |
 | iOS (CocoaPods) | `AffiseModule/Hardware` | `1.7.19` |
 | iOS (SwiftPM) | `AffiseModuleHardware` | `1.7.19` |
-
-For CocoaPods, include the [Affise podspec repository](https://github.com/affise/affise-podspecs) ahead of the public CocoaPods CDN in the app's `Podfile`.

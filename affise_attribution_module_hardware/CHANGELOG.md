@@ -5,8 +5,8 @@
 ### Added
 
 - Flutter package for native Affise module `affise_attribution_module_hardware`.
-- Advertising module wrapper `com.affise:module-hardware` for Android.
-- Advertising module wrapper `AffiseModule/Hardware` for iOS.
+- Hardware module wrapper `com.affise:module-hardware` for Android.
+- Hardware module wrapper `AffiseModule/Hardware` for iOS.
 
 ### Changed
 
