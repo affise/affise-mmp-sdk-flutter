@@ -19,12 +19,12 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.19
-  affise_attribution_module_huawei: ^1.7.19
+  affise_attribution_lib: ^1.7.20
+  affise_attribution_module_huawei: ^1.7.20
 ```
 
 ## Native Dependencies
 
 | Platform | Dependency | Version |
 | --- | --- | --- |
-| Android | `com.affise:module-huawei` | `1.7.19` |
+| Android | `com.affise:module-huawei` | `1.7.20` |

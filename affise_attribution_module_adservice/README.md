@@ -19,13 +19,13 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.19
-  affise_attribution_module_adservice: ^1.7.19
+  affise_attribution_lib: ^1.7.20
+  affise_attribution_module_adservice: ^1.7.20
 ```
 
 ## Native Dependencies
 
 | Platform | Dependency | Version |
 | --- | --- | --- |
-| iOS (CocoaPods) | `AffiseModule/AdService` | `1.7.19` |
-| iOS (SwiftPM) | `AffiseModuleAdService` | `1.7.19` |
+| iOS (CocoaPods) | `AffiseModule/AdService` | `1.7.20` |
+| iOS (SwiftPM) | `AffiseModuleAdService` | `1.7.20` |

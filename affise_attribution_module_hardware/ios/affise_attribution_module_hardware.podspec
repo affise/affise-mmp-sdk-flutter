@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'affise_attribution_module_hardware'
-  s.version          = '1.7.19'
+  s.version          = '1.7.20'
   s.summary          = 'Affise Attribution Hardware Module Flutter wrapper.'
   s.homepage         = 'https://affise.com'
   s.license          = { :file => '../LICENSE' }

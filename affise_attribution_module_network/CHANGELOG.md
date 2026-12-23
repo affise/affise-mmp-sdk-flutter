@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.20] - 2026-12-23
+
+### Changed
+
+- Update native Android to [`1.7.20`](https://github.com/affise/affise-mmp-sdk-android/blob/v1.7.20/CHANGELOG.md)
+
 ## [1.7.19] - 2026-12-08
 
 ### Changed
@@ -35,6 +41,7 @@
 
 - Update native Android to [`1.7.15`](https://github.com/affise/affise-mmp-sdk-android/blob/v1.7.15/CHANGELOG.md)
 
+[1.7.20]: https://github.com/affise/affise-mmp-sdk-flutter/compare/1.7.19...1.7.20
 [1.7.19]: https://github.com/affise/affise-mmp-sdk-flutter/compare/1.7.18...1.7.19
 [1.7.18]: https://github.com/affise/affise-mmp-sdk-flutter/compare/1.7.17...1.7.18
 [1.7.17]: https://github.com/affise/affise-mmp-sdk-flutter/compare/1.7.16...1.7.17

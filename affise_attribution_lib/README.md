@@ -158,7 +158,7 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.19
+  affise_attribution_lib: ^1.7.20
 ```
 
 ### Integrate as git dependency
@@ -250,7 +250,7 @@ Affise
 
 #### Android
 
-Example [`example/android/app/build.gradle`](example/android/app/build.gradle)
+Example [`example/android/app/build.gradle.kts`](example/android/app/build.gradle.kts)
 
 ```groovy
 android {
@@ -341,23 +341,23 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.19
-  affise_attribution_module_adservice: ^1.7.19
-  affise_attribution_module_advertising: ^1.7.19
-  affise_attribution_module_androidid: ^1.7.19
-  affise_attribution_module_appsflyer: ^1.7.19
-  affise_attribution_module_google: ^1.7.19
-  affise_attribution_module_hardware: ^1.7.19
-  affise_attribution_module_huawei: ^1.7.19
-  affise_attribution_module_link: ^1.7.19
-  affise_attribution_module_meta: ^1.7.19
-  affise_attribution_module_network: ^1.7.19
-  affise_attribution_module_persistent: ^1.7.19
-  affise_attribution_module_phone: ^1.7.19
-  affise_attribution_module_rustore: ^1.7.19
-  affise_attribution_module_status: ^1.7.19
-  affise_attribution_module_subscription: ^1.7.19
-  affise_attribution_module_tiktok: ^1.7.19
+  affise_attribution_lib: ^1.7.20
+  affise_attribution_module_adservice: ^1.7.20
+  affise_attribution_module_advertising: ^1.7.20
+  affise_attribution_module_androidid: ^1.7.20
+  affise_attribution_module_appsflyer: ^1.7.20
+  affise_attribution_module_google: ^1.7.20
+  affise_attribution_module_hardware: ^1.7.20
+  affise_attribution_module_huawei: ^1.7.20
+  affise_attribution_module_link: ^1.7.20
+  affise_attribution_module_meta: ^1.7.20
+  affise_attribution_module_network: ^1.7.20
+  affise_attribution_module_persistent: ^1.7.20
+  affise_attribution_module_phone: ^1.7.20
+  affise_attribution_module_rustore: ^1.7.20
+  affise_attribution_module_status: ^1.7.20
+  affise_attribution_module_subscription: ^1.7.20
+  affise_attribution_module_tiktok: ^1.7.20
 ```
 
 #### Native
@@ -370,24 +370,24 @@ Add modules to android project
 
 | Module         | Version                                                                                                                                                                      |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `ADVERTISING`  | [![module-advertising](https://img.shields.io/maven-central/v/com.affise/module-advertising?label=latest)](https://mvnrepository.com/artifact/com.affise/module-advertising) |
-| `ANDROIDID`    | [![module-androidid](https://img.shields.io/maven-central/v/com.affise/module-androidid?label=latest)](https://mvnrepository.com/artifact/com.affise/module-androidid)       |
-| `APPSFLYER`    | [![module-appsflyer](https://img.shields.io/maven-central/v/com.affise/module-appsflyer?label=latest)](https://mvnrepository.com/artifact/com.affise/module-appsflyer)       |
-| `HARDWARE`     | [![module-hardware](https://img.shields.io/maven-central/v/com.affise/module-hardware?label=latest)](https://mvnrepository.com/artifact/com.affise/module-hardware)          |
-| `LINK`         | [![module-link](https://img.shields.io/maven-central/v/com.affise/module-link?label=latest)](https://mvnrepository.com/artifact/com.affise/module-link)                      |
-| `NETWORK`      | [![module-network](https://img.shields.io/maven-central/v/com.affise/module-network?label=latest)](https://mvnrepository.com/artifact/com.affise/module-network)             |
-| `PHONE`        | [![module-phone](https://img.shields.io/maven-central/v/com.affise/module-phone?label=latest)](https://mvnrepository.com/artifact/com.affise/module-phone)                   |
-| `STATUS`       | [![module-status](https://img.shields.io/maven-central/v/com.affise/module-status?label=latest)](https://mvnrepository.com/artifact/com.affise/module-status)                |
-| `SUBSCRIPTION` | [![module-status](https://img.shields.io/maven-central/v/com.affise/module-subscription?label=latest)](https://mvnrepository.com/artifact/com.affise/module-subscription)    |
-| `RUSTORE`      | [![module-rustore](https://img.shields.io/maven-central/v/com.affise/module-rustore?label=latest)](https://mvnrepository.com/artifact/com.affise/module-rustore)             |
-| `HUAWEI`       | [![module-rustore](https://img.shields.io/maven-central/v/com.affise/module-huawei?label=latest)](https://mvnrepository.com/artifact/com.affise/module-huawei)               |
-| `META`         | [![module-meta](https://img.shields.io/maven-central/v/com.affise/module-meta?label=latest)](https://mvnrepository.com/artifact/com.affise/module-meta)                      |
-| `TIKTOK`         | [![module-tiktok](https://img.shields.io/maven-central/v/com.affise/module-tiktok?label=latest)](https://mvnrepository.com/artifact/com.affise/module-tiktok)                      |
+| `ADVERTISING`  | [![module-advertising v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-advertising/1.7.20/module-advertising-1.7.20.aar) |
+| `ANDROIDID`    | [![module-androidid v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-androidid/1.7.20/module-androidid-1.7.20.aar)       |
+| `APPSFLYER`    | [![module-appsflyer v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-appsflyer/1.7.20/module-appsflyer-1.7.20.aar)       |
+| `HARDWARE`     | [![module-hardware v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-hardware/1.7.20/module-hardware-1.7.20.aar)          |
+| `LINK`         | [![module-link v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-link/1.7.20/module-link-1.7.20.aar)                      |
+| `NETWORK`      | [![module-network v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-network/1.7.20/module-network-1.7.20.aar)             |
+| `PHONE`        | [![module-phone v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-phone/1.7.20/module-phone-1.7.20.aar)                   |
+| `STATUS`       | [![module-status v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-status/1.7.20/module-status-1.7.20.aar)                |
+| `SUBSCRIPTION` | [![module-subscription v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-subscription/1.7.20/module-subscription-1.7.20.aar)    |
+| `RUSTORE`      | [![module-rustore v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-rustore/1.7.20/module-rustore-1.7.20.aar)             |
+| `HUAWEI`       | [![module-huawei v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-huawei/1.7.20/module-huawei-1.7.20.aar)               |
+| `META`         | [![module-meta v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-meta/1.7.20/module-meta-1.7.20.aar)                      |
+| `TIKTOK`         | [![module-tiktok v1.7.20](https://badges.ws/badge/aar-v1.7.20-3b82f6)](https://europe-west4-maven.pkg.dev/ma-sdk/sdk/com/affise/module-tiktok/1.7.20/module-tiktok-1.7.20.aar)                      |
 
-Example [`example/android/app/build.gradle`](example/android/app/build.gradle)
+Example [`example/android/app/build.gradle.kts`](example/android/app/build.gradle.kts)
 
 ```gradle
-final affise_version = '1.7.19'
+final affise_version = '1.7.20'
 
 dependencies {
     // Affise modules
@@ -413,16 +413,28 @@ Add modules to iOS project
 
 | Module         |                                       Version                                        |
 |----------------|:------------------------------------------------------------------------------------:|
-| `ADSERVICE`    | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `ADVERTISING`  | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `APPSFLYER`    | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `GOOGLE`       | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `HARDWARE`     | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `LINK`         | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `PERSISTENT`   | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `STATUS`       | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `SUBSCRIPTION` | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
-| `TIKTOK`       | [![latest](https://badges.ws/cocoapods/v/AffiseModule)](https://github.com/CocoaPods/Specs/tree/master/Specs/0/3/d/AffiseModule/) |
+| `ADSERVICE`    | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `ADVERTISING`  | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `APPSFLYER`    | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `GOOGLE`       | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `HARDWARE`     | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `LINK`         | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `PERSISTENT`   | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `STATUS`       | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `SUBSCRIPTION` | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+| `TIKTOK`       | [![pod v1.7.20](https://badges.ws/badge/pod-v1.7.20-3b82f6)](https://github.com/affise/affise-podspecs) |
+
+> [!CAUTION]
+>
+> 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
+>
+> [Since December 2nd 2026 CocoaPods is Read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/)
+>
+> Versions `1.7.19+` are using [custom сocoapods repo](https://github.com/affise/affise-podspecs).
+>
+> Previously published versions remain available on `CocoaPods`.
+>
+> 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
 
 Example [example/ios/Podfile](example/ios/Podfile)
 
@@ -433,7 +445,7 @@ source 'https://cdn.cocoapods.org/'
 target 'Runner' do
   # ...
   
-  affise_version = '1.7.19'
+  affise_version = '1.7.20'
   # All Affise Modules
   pod 'AffiseModule', affise_version
   # Or only specific Modules
@@ -1277,7 +1289,7 @@ Supported service providers:
 
 #### iOS APNs
 
-Edit `[AppDelegate.swift](ios/Runner/AppDelegate.swift)`
+Edit [`AppDelegate.swift`](example/ios/Runner/AppDelegate.swift)
 
 ```swift
 import AffiseAttributionLib

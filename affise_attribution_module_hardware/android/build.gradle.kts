@@ -1,5 +1,5 @@
 group = "com.affise.affise_attribution_module_hardware"
-version = "1.7.19"
+version = "1.7.20"
 
 buildscript {
     val kotlinVersion = "2.2.20"
@@ -52,5 +52,5 @@ android {
 }
 
 dependencies {
-    implementation("com.affise:module-hardware:1.7.19")
+    implementation("com.affise:module-hardware:${project.version}")
 }

@@ -1,5 +1,5 @@
 group = "com.affise.affise_attribution_module_network"
-version = "1.7.19"
+version = "1.7.20"
 
 buildscript {
     val kotlinVersion = "2.2.20"
@@ -71,7 +71,7 @@ android {
 }
 
 dependencies {
-    implementation("com.affise:module-network:1.7.19")
+    implementation("com.affise:module-network:${project.version}")
 
     testImplementation("org.jetbrains.kotlin:kotlin-test")
     testImplementation("org.mockito:mockito-core:5.0.0")

@@ -19,14 +19,14 @@ or add dependency to `pubspec.yaml` in your flutter application
 
 ```yaml
 dependencies:
-  affise_attribution_lib: ^1.7.19
-  affise_attribution_module_tiktok: ^1.7.19
+  affise_attribution_lib: ^1.7.20
+  affise_attribution_module_tiktok: ^1.7.20
 ```
 
 ## Native Dependencies
 
 | Platform | Dependency | Version |
 | --- | --- | --- |
-| Android | `com.affise:module-tiktok` | `1.7.19` |
-| iOS (CocoaPods) | `AffiseModule/TikTok` | `1.7.19` |
-| iOS (SwiftPM) | `AffiseModuleTikTok` | `1.7.19` |
+| Android | `com.affise:module-tiktok` | `1.7.20` |
+| iOS (CocoaPods) | `AffiseModule/TikTok` | `1.7.20` |
+| iOS (SwiftPM) | `AffiseModuleTikTok` | `1.7.20` |
